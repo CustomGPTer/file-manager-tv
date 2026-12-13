@@ -12,6 +12,27 @@
 
 File Manager TV browses your Android TV, USB drives and pinned folders with the remote, copies and moves files with checks that keep them safe, opens ZIP and TAR archives, and sends files to and from a phone or computer by QR code. It also opens files on your own SMB, SFTP or WebDAV server. No adverts, no account and no tracking.
 
+### Files
+
+- **Copy and move with checks:** If the destination changes before a copy finishes, it stops and leaves your files where they were. Interrupted tasks can be retried.
+- **Trash and restore:** Deleted files go to the trash where the storage allows it, and can be put back.
+- **Batch rename:** Preview new names for a whole selection before anything changes.
+- **ZIP and TAR:** Open archives, extract them and make new ZIP files.
+
+### On the TV
+
+- **Previews:** Pictures, video, music and text, without leaving the app.
+- **Search:** Search the folder you're in and its subfolders.
+- **Install APKs:** Hand an app file to Android's installer, which asks you to confirm.
+- **Comfort:** Large text, high-contrast focus and reduced motion.
+
+### Your other devices
+
+- **QR transfer:** The TV hosts a page for up to 10 minutes. Scan it to send files to the TV, which asks you to accept each one, or to download files from it.
+- **SMB, SFTP and WebDAV:** Browse and copy from your own NAS or home server.
+- **Share:** Send files to other apps on the TV with Android's share sheet.
+- **Pinned folders:** Keep the folders you use most one click away.
+
 ## Download the File Manager TV APK
 
 - **Official download:** [torusapps.com/file-manager-tv](https://torusapps.com/file-manager-tv/), with the app's screens, release notes and privacy X-ray.
