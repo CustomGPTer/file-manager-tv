@@ -10,17 +10,18 @@
 
 ## About File Manager TV
 
-File Manager TV browses your Android TV, USB drives and pinned folders with the remote, copies and moves files with checks that keep them safe, opens ZIP and TAR archives, and sends files to and from a phone or computer by QR code. It also opens files on your own SMB, SFTP or WebDAV server. No adverts, no account and no tracking.
+File Manager TV finds every video, picture, song and app file on your Android TV and its USB drives, and opens them with the remote. Press Allow once and it's ready. It copies and moves files with checks that keep them safe, opens ZIP and TAR archives, and sends files to and from a phone or computer by QR code. It also opens files on your own SMB, SFTP or WebDAV server. No adverts, no account and no tracking.
 
 ### Files
 
 - **Copy and move with checks:** If the destination changes before a copy finishes, it stops and leaves your files where they were. Interrupted tasks can be retried.
-- **Trash and restore:** Deleted files go to the trash where the storage allows it, and can be put back.
+- **Trash and restore:** Files you delete from the TV go to the trash and can be put back. On USB drives, deleting is permanent and it asks you first.
 - **Batch rename:** Preview new names for a whole selection before anything changes.
 - **ZIP and TAR:** Open archives, extract them and make new ZIP files.
 
 ### On the TV
 
+- **Everything in one place:** Videos, Pictures, Music and Apps each gather every file of that kind from the TV and its USB drives.
 - **Previews:** Pictures, video, music and text, without leaving the app.
 - **Search:** Search the folder you're in and its subfolders.
 - **Install APKs:** Hand an app file to Android's installer, which asks you to confirm.
@@ -37,7 +38,8 @@ File Manager TV browses your Android TV, USB drives and pinned folders with the 
 
 - **Official download:** [torusapps.com/file-manager-tv](https://torusapps.com/file-manager-tv/), with the app's screens, release notes and privacy X-ray.
 - **From GitHub:** the APK is attached to each release on the [Releases page](https://github.com/CustomGPTer/file-manager-tv/releases).
-- **Needs:** Android 10 or later. **Works on:** Android TV.
+- **Needs:** Android 7 or later. **Works on:** Android TV.
+- **First start:** the TV asks if File Manager TV may see your files. Press Allow access, then Allow.
 - **Update box:** When a new version is out on torusapps.com, a box offers Update now or Later. Update now downloads it, checks it is genuine and installs it; Later asks again the next time the app is opened.
 - **Updates:** the free [Torus Apps](https://torusapps.com/torusapps/) app installs every Torus app and keeps them up to date.
 
