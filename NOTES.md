@@ -1,7 +1,8 @@
-## File Manager TV 1.0.7
+File Manager TV 1.0.8: the app now updates itself.
 
-The first release on torusapps.com.
+- File Manager TV now updates itself. When a new version is out on torusapps.com, a box offers Update now and Later.
+- Update now downloads the new version from torusapps.com, checks it is genuine and installs it. Your pinned folders, servers and settings stay.
+- Later asks again the next time the app is opened. The box never opens over another box or a running task.
+- To check, the app reads torusapps.com's public, signed list of apps when it opens (at most once an hour). Nothing about you or your files is sent. Check for updates in About now checks straight away.
 
-File Manager TV is a private file manager made for Android TV and the TV remote. Browse the TV, USB drives and pinned folders, copy and move with checks that leave your files safe if anything changes, open ZIP and TAR archives, preview pictures, video, music and text, and install APKs. Send files to and from a phone or computer by scanning a QR code, and open files on your own SMB, SFTP or WebDAV server. No adverts, no account and no tracking.
-
-Download FileManagerTV.apk below, or from https://torusapps.com/file-manager-tv/
+Installs over the earlier version and keeps everything.
